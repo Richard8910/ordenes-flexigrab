@@ -6,7 +6,7 @@ from datetime import date
 class PlacaCreate(BaseModel):
     cantidad: int = Field(..., gt=0, description="Cantidad de placas producidas")
     ancho: float = Field(..., gt=0, description="Ancho de la placa en centímetros")
-    Largo: float = Field(..., gt=0, description="Largo de la placa en centímetros")
+    largo: float = Field(..., gt=0, description="Largo de la placa en centímetros")
 
 # Esquema de la Ordenes de grabado
 class OrdenCreate(BaseModel):

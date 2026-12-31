@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordenes Grabados</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+  <h1 class="logo">Ordenes Grabados</h1>
+  <nav class="acciones">
+    <button type="button" id="btn-ver-libreta" class="btn-secundario">Libreta Digital</button>
+    <button type="button" id="btn-ver-nueva" class="btn-primario">Nueva Orden</button>
+  </nav>
+</header>
+
+<main class="contenedor">
+  <!-- VISTA 1: Visible por defecto -->
+  <section id="vista-nueva-orden">
+    <h2>Nueva Orden de Grabado</h2>
+    <p>Aquí irá tu formulario de captura...</p>
+  </section>
+
+  <!-- VISTA 2: Oculta al cargar la página -->
+  <section id="vista-libreta" class="oculto">
+    <h2>Libreta Digital</h2>
+    <p>Aquí irá la tabla de órdenes...</p>
+  </section>
+</main>
+
+    
+</body>
+</html>
+
+

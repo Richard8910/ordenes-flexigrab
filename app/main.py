@@ -2,6 +2,7 @@ from fastapi import FastAPI, Depends, HTTPException
 from fastapi.responses import FileResponse
 from sqlalchemy.orm import Session
 from sqlalchemy import text
+from fastapi.staticfiles import StaticFiles
 
 from app.database import get_db
 from app.schemas import OrdenCreate, ProcesoUpdate, FacturaUpdate
@@ -9,21 +10,17 @@ from app.pdf_generator import generar_pdf_orden
 
 app = FastAPI(title="Ordenes Grabados API", description="API para gestionar órdenes de grabados", version="1.0.0")
 
-def get_db():
-    db = sessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
+app.mount("/static", StaticFiles(directory="frontend"), name="static")
+app.mount("/pdf_generados", StaticFiles(directory="pdf_generados"), name="pdf_generados")
+
+@app.get("/")
+def servir_frontend():
+    return FileResponse("frontend/index.html")
 
 @app.get("/probar_conexion")
 def probar_conexion(db: Session = Depends(get_db)):
     resultado = db.execute(text("SELECT current_database();")).scalar()
     return {"mensaje": f"Conexión exitosa a la base de datos: {resultado}"}
-
-
-
-app = FastAPI(title="API Órdenes de Grabados Flexográficos")
 
 
 # 1. CREAR ORDEN, CALCULAR TOTALES Y DEVOLVER PDF
