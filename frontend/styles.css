@@ -40,10 +40,19 @@ css
 }
 
 .btn-secundario {
-  background-color: #0a9779;
+  background-color: #2656ad;
   color: #e2e8f0;
 }
 
 .oculto {
   display: none !important;
+}
+
+.formulario {
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 600px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }

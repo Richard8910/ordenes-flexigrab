@@ -20,7 +20,87 @@
   <!-- VISTA 1: Visible por defecto -->
   <section id="vista-nueva-orden">
     <h2>Nueva Orden de Grabado</h2>
-    <p>Aquí irá tu formulario de captura...</p>
+    <form id="formulario-nueva-orden" class="tarjeta-post">
+        <div class="grid-formulario"> 
+        
+        <div class="campo">
+        <label for="cartonera">Cartonera:</label>
+        <input type="text" id="cartonera" name="cartonera" required>
+        </div>
+        <div class="campo">
+        <label for="nombre_diseno">Nombre del Diseño:</label>
+        <input type="text" id="nombre_diseno" name="nombre_diseno" required>
+        </div>
+        <div class="campo">
+        <label for="clave_diseno">Clave del Diseño:</label>
+        <input type="text" id="clave_diseno" name="clave_diseno" required>
+        </div>
+        <div class="campo">
+        <label for="dibujo">Dibujó:</label>
+        <select id="dibujo" name="dibujo" required>
+            <option value="">Seleccionar</option>
+            <option value="Hector">Hector</option>
+            <option value="Ricardo">Ricardo</option>
+        </select>
+        </div>
+        <div class="campo">
+        <label for="fecha_dibujo">Fecha del Dibujo:</label>
+        <input type="date" id="fecha_dibujo" name="fecha_dibujo">
+        </div>
+        <div class="campo">
+        <label for="fotolito">Fotolito:</label>
+        <select id="fotolito" name="fotolito" required>
+            <option value="">Seleccionar</option>
+            <option value="Hector">Hector</option>
+            <option value="Ricardo">Ricardo</option>
+        </select>
+        </div>
+        <div class="campo">
+        <label for="fecha_fotolito">Fecha del Fotolito:</label>
+        <input type="date" id="fecha_fotolito" name="fecha_fotolito">
+        </div>
+         <div class="campo">
+        <label for="corte">Corte:</label>
+        <select id="corte" name="corte" required>
+            <option value="">Seleccionar</option>
+            <option value="Hector">Hector</option>
+            <option value="Ricardo">Ricardo</option>
+        </select>
+        </div>
+        <div class="campo">
+        <label for="fecha_corte">Fecha del Corte:</label>
+        <input type="date" id="fecha_corte" name="fecha_corte">
+        </div>
+        <div class="campo">
+        <label for="prioridad">Prioridad:</label>
+        <select id="prioridad" name="prioridad" required>
+            <option value="">Seleccionar</option>
+            <option value="baja">Normal</option>
+            <option value="media">Urgente</option>
+        </select>
+        </div>
+        <div class="campo"> 
+        <label for="cyrel">Cyrel:</label>
+        <select id="cyrel" name="cyrel" required>
+            <option value="">Seleccionar</option>
+            <option value="250">250</option>
+            <option value="185">185</option>
+            <option value="155">155</option>
+            <option value="112">112</option>
+            <option value="Negativo">Negativo</option>
+        </select>
+        </div>
+        <div class="campo">
+        <label for="precio_unitario">Precio Unitario:</label>
+        <select id ="precio_unitario" name="precio_unitario" required>
+            <option value="">Seleccionar</option>
+            <option value="0.65">0.65</option>
+            <option value="0.60">0.60</option>
+        </select>
+        </div>
+
+        </div>
+    </form>
   </section>
 
   <!-- VISTA 2: Oculta al cargar la página -->

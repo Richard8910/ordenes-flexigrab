@@ -17,12 +17,6 @@ app.mount("/pdf_generados", StaticFiles(directory="pdf_generados"), name="pdf_ge
 def servir_frontend():
     return FileResponse("frontend/index.html")
 
-@app.get("/probar_conexion")
-def probar_conexion(db: Session = Depends(get_db)):
-    resultado = db.execute(text("SELECT current_database();")).scalar()
-    return {"mensaje": f"Conexión exitosa a la base de datos: {resultado}"}
-
-
 # 1. CREAR ORDEN, CALCULAR TOTALES Y DEVOLVER PDF
 @app.post("/ordenes/")
 def crear_orden(orden: OrdenCreate, db: Session = Depends(get_db)):
